@@ -1,0 +1,23 @@
+postman-clone/
+├── server/
+│   ├── package.json
+│   └── index.js
+├── src/
+│   ├── components/
+│   │   ├── ui/ (Shadcn components assumed installed)
+│   │   ├── CollectionsPanel.tsx
+│   │   ├── HistoryPanel.tsx
+│   │   ├── KeyValueEditor.tsx
+│   │   ├── MethodSelector.tsx
+│   │   ├── RequestPanel.tsx
+│   │   └── ResponsePanel.tsx
+│   ├── types/
+│   │   └── api.ts
+│   ├── utils/
+│   │   └── api.ts
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── package.json
+├── vite.config.ts
+└── tsconfig.json
